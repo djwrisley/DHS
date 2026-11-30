@@ -12,7 +12,7 @@ tags:
   - geoAI
 ---
 
-# Guidelines for the Assignment (Draft): 
+# Guidelines for the Assignment (Final): 
 
 ## The Assignment
 
@@ -101,7 +101,7 @@ You do not need to answer all of these questions; instead, use them to think thr
 - When you mapped the data, did you see any interesting or surprising patterns? Were there areas of concentration of points? Did mapping lead to any visible clusters? 
 - What kinds of features did you learn about typical of this place?
 - How did any suggestions about relevant features in the dataset given by the LLM match (or not match) your research?
-- How much of your work do you feel  you outsourced to a machine?
+- How much of your work do you feel you outsourced to a machine?
 - What kind of human judgment remains in an assignment such as this one?  
 - How did you create prompt(s) for ChatGPT, Gemini, Mistral or other tool to automate the creation and revision of maps? What kind of "engineering" did you have to do to get better results with the prompts?
 - Did diagnosing issues in the India or UAE maps help you understand issues in yours? If so, how?
