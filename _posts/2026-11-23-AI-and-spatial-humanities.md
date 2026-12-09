@@ -122,6 +122,8 @@ You do not need to answer all of these questions; instead, use them to think thr
 - Did diagnosing issues in the India or UAE maps help you understand issues in yours? If so, how?
 - Do you agree with Muehlenhaus that anticipating the audience for a given map is a key design principle? Why? 
 - How did you use detail level, labels and icons, buttons and filters, the screen and settings?
+- Did the LLM(s) you use bring other knowledge of the country to the process? What knowledge? How were you able to tell? 
 - Can you think of any specific disadvantages of using this "prompt cartographic" method?
 - How much (or how little) freedom did prompting give you compared to the RMarkdown notebooks we used earlier in the course?
+- If you were going to add a dataset other than GeoNames about the topic of your choice? What would it be? 
 - How does the way you filtered the data to reveal some of its features affect how it might be understood (you could refer back to any of the readings, perhaps Kitchin and Lauriault)? 
