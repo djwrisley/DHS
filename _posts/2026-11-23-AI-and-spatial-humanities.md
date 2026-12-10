@@ -20,7 +20,7 @@ The "Prompt Cartography and Spatial Humanities" Assignment is an assignment in o
 
 - **Format**: Individual or pairs (maximum 2 people)
 - **Length**: Approximately 1500-2000 words (about an 8-minute read).
-- **Due Date**: Monday, 14 December 2026, 11:59pm. Since I have to complete the grades quickly there can be no extensions. 
+- **Due Date**: Wednesday, 16 December 2026, 5:00pm. Since I have to complete the grades quickly there can be no extensions. 
 - **Medium**: a post in Github pages, with screenshots and interactive maps 
 - **Credit**: If you have only completed two assignments so far, this exercise will count as the third required one, that is, 30%. If you have completed three assignments, this assignment can replace one of the others if the grade is signicantly  higher, or count for up to 5 points of extra credit on the semester's grade. 
 
@@ -31,6 +31,8 @@ If you work in pairs, it can be written together, but should be posted on each o
 In Assignment 1, we created an interactive visualization in three layers of three different features in GeoNames data for the country of your choice. 
 
 In this optional Assignment, number 4, you will focus on identifying some kind of pattern in the GeoNames data dump for a country of your choice (or for a few countries that sit right next to each other). One possible approach would be linguistic or toponymic patterns in placenames since there are so many names, but you can also focus on any element of the data you wish. You could also focus on linguistic patterns combined with another feature of the data, such as elevation or population. You will design a web map and visualize it along with any design features you find helpful. 
+
+NB: If you choose to use data other than the GeoNames data dump, please clear it with your instructor before beginning. You should do all of the steps of the assignment with your own data, and in addition, contextualize the scenario for a general reader. 
 
 Below is a **draft** map of India in which places containing specific patterns are used. It is based on a map I created during a spatial humanities seminar at IIT Delhi in January 2026. It communicates how certain placenames contain features pointing to language, religion and culture. 
 
